@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小奶娃 - 个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .name {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .title {
+            font-size: 16px;
+            opacity: 0.9;
+            letter-spacing: 0.5px;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .intro-section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .intro-text {
+            font-size: 18px;
+            color: #2d3748;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .about-section {
+            margin-bottom: 40px;
+        }
+
+        .about-text {
+            font-size: 15px;
+            color: #4a5568;
+            line-height: 1.8;
+            letter-spacing: 0.3px;
+        }
+
+        .social-section {
+            border-top: 1px solid #e2e8f0;
+            padding-top: 40px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #f7fafc;
+            border: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #667eea;
+            font-weight: 600;
+            font-size: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .social-link:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-5px);
+            border-color: #667eea;
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.2);
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 30px;
+            }
+
+            .avatar {
+                width: 100px;
+                height: 100px;
+                font-size: 40px;
+            }
+
+            .name {
+                font-size: 28px;
+            }
+
+            .title {
+                font-size: 14px;
+            }
+
+            .content {
+                padding: 40px 30px;
+            }
+
+            .intro-text {
+                font-size: 16px;
+            }
+
+            .about-text {
+                font-size: 14px;
+            }
+
+            .social-links {
+                gap: 15px;
+            }
+
+            .social-link {
+                width: 45px;
+                height: 45px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="avatar">👶</div>
+            <h1 class="name">小奶娃</h1>
+            <p class="title">金融部的小襁褓</p>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content">
+            <!-- Intro -->
+            <div class="intro-section">
+                <p class="section-title">关于我</p>
+                <p class="intro-text">热爱金融、文学、旅游</p>
+            </div>
+
+            <!-- About -->
+            <div class="about-section">
+                <p class="section-title">自我介绍</p>
+                <p class="about-text">
+                    我是一名充满热情的金融专业人士，致力于探索金融创新的边界。
+                    凭借敏锐的市场洞察力和扎实的专业基础，我能够在复杂的金融环境中找到机遇，
+                    为团队创造价值。热爱学习新知识，相信持续进步是成功的关键。
+                </p>
+            </div>
+
+            <!-- Social Media Footer -->
+            <div class="social-section">
+                <p class="section-title" style="text-align: center;">联系我</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="GitHub">GH</a>
+                    <a href="#" class="social-link" title="LinkedIn">in</a>
+                    <a href="#" class="social-link" title="Twitter">TW</a>
+                    <a href="#" class="social-link" title="Email">✉️</a>
+                    <a href="#" class="social-link" title="微信">微</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
